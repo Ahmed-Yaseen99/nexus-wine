@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "base": "4c5e47d409a8012da3c678f09650acef4a7a27a1",
-  "xgameruntime": "4443d11d06b0dfd24514dce1ad494e3d246a1fd1",
+  "xgameruntime": "c3155f9ce5c114f3abb432aba6fbbc8c051d1a13",
   "files": {
     "nexus/tests/gameinput-callback.c": "dcaf7fefa68fd0bd08c24d439d0c1ac2f39c6601b03c1cc0db49b1432c1fb84c",
     "dlls/gameinput/gameinput.c": "0b87b47b1ff5dadd4c79704f87f392bc5b4dfe78901450499931c8608546096c",
@@ -28,7 +28,7 @@
     "dlls/ncrypt/main.c": "d1364b9039736fb288781c4e1e2da8b913dda92759ef345e5128558c79ba80c1",
     "dlls/ncrypt/ncrypt_internal.h": "98ae3527cb45a3aae957852f9c8295716aa35ff6c305352c4b19f75e664bd867",
     "dlls/ncrypt/tests/ncrypt.c": "1de9d8bbe9f64f28cb8144c9dded965a2fb581987692a6165c37c6acd3f3e8d8",
-    "dlls/ntdll/unix/loader.c": "39988742766f19828b974271459a659c775bbf2314dbd25a4636c75127d2a518",
+    "dlls/ntdll/unix/loader.c": "0da5261b9f77b723942331cdad20f978e350271ae7d4d04a1afb407d12edc9c9",
     "dlls/propsys/propsys_main.c": "250b3489cc5e679fe9012515b645ca9c6570f59ed8779d7c7fd7113facacda6a",
     "dlls/twinapi.appcore/Makefile.in": "5e4bc0304134b666989cfb01858d34878173e858679e7d6745c1ccde987cce45",
     "dlls/twinapi.appcore/appstate-registration.h": "f011a711a77fd91a7d30d63f91adebcc31a2c161130af1160cd2b960f812f016",
