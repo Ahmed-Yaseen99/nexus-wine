@@ -3,6 +3,10 @@
   "base": "4c5e47d409a8012da3c678f09650acef4a7a27a1",
   "xgameruntime": "c3155f9ce5c114f3abb432aba6fbbc8c051d1a13",
   "files": {
+    "dlls/cfgmgr32/cfgmgr32.c": "5e11020df8eaf58dc1401a1691b9fcc846abe8c467087dbf6dbfdadeda9027e0",
+    "dlls/cfgmgr32/tests/cfgmgr32.c": "5fe099bb6daafe46f3f0be3df24f2d7c764394fa55579f1739693791e9c4e4ce",
+    "dlls/hid/hidp.c": "95ed1bc0e19be9123272741817714642458162aa048869f2d35f3953c5a4b2af",
+    "dlls/hidclass.sys/pnp.c": "612e160d016fda2071f444a0b4e61e970acad065e1061bf7689f22ac215a7b1f",
     "nexus/tests/gameinput-callback.c": "dcaf7fefa68fd0bd08c24d439d0c1ac2f39c6601b03c1cc0db49b1432c1fb84c",
     "dlls/gameinput/gameinput.c": "0b87b47b1ff5dadd4c79704f87f392bc5b4dfe78901450499931c8608546096c",
     "loader/wine.inf.in": "d02d88541286328ed125338a4b94e3ff864c70700d24f5c5ed48a41ba4345b4b",
